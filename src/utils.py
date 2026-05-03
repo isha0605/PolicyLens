@@ -40,8 +40,28 @@ def split_into_chunks(text: str, chunk_size: int = 700, overlap: int = 100) -> L
 
 
 def extract_candidate_clauses(text: str) -> List[str]:
-    chunks = split_into_chunks(text, chunk_size=420, overlap=60)
-    return [chunk for chunk in chunks if len(chunk.split()) > 6]
+    cleaned = normalize_whitespace(text)
+    if not cleaned:
+        return []
+
+    sentences = [sentence.strip() for sentence in re.split(r"(?<=[.!?])\s+", cleaned) if sentence.strip()]
+    clauses: List[str] = []
+    current: List[str] = []
+
+    for sentence in sentences:
+        candidate = " ".join(current + [sentence]).strip()
+        if len(candidate) <= 420:
+            current.append(sentence)
+            continue
+
+        if current:
+            clauses.append(" ".join(current).strip())
+        current = [sentence]
+
+    if current:
+        clauses.append(" ".join(current).strip())
+
+    return [clause for clause in clauses if len(clause.split()) > 6]
 
 
 def keyword_hits(text: str, keywords: Iterable[str]) -> List[str]:

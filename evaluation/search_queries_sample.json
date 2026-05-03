@@ -1,0 +1,17 @@
+[
+  {
+    "query": "risk clause for incomplete claim documents",
+    "expected_document": "auto_policy_sample.pdf",
+    "expected_terms": ["sole discretion", "materially incomplete"]
+  },
+  {
+    "query": "policy can change terms without notice because of regulation",
+    "expected_document": "health_policy_sample.pdf",
+    "expected_terms": ["without notice", "regulation"]
+  },
+  {
+    "query": "terminate coverage after fraud or concealment",
+    "expected_document": "property_policy_sample.pdf",
+    "expected_terms": ["terminate", "fraud"]
+  }
+]

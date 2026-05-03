@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PolicyLens</title>
+    <meta
+      name="description"
+      content="PolicyLens extracts insurance policy entities, retrieves semantic clause evidence, and flags high-exposure contract risks."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/">PolicyLens</a>
+      <nav aria-label="Primary navigation">
+        <a href="#workflow">Workflow</a>
+        <a href="#impact">Impact</a>
+        <a href="#deploy">Deploy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Insurance policy intelligence</p>
+          <h1>Turn policy PDFs into an action register before risk hides in the fine print.</h1>
+          <p class="lede">
+            PolicyLens converts dense insurance policies into priority actions, coverage-gap signals,
+            obligation trackers, semantic clause search, and grounded answers.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#workflow">Explore workflow</a>
+            <a class="button secondary" href="#deploy">Deployment notes</a>
+          </div>
+        </div>
+        <div class="product-shot" aria-label="PolicyLens analysis preview">
+          <div class="panel-head">
+            <span>Risk Workbench</span>
+            <span>3 docs indexed</span>
+          </div>
+          <div class="metric-row">
+            <div><strong>12</strong><span>Actions</span></div>
+            <div><strong>5</strong><span>Gaps</span></div>
+            <div><strong>7</strong><span>Obligations</span></div>
+          </div>
+          <div class="risk-item high">
+            <span>High risk | Score 100</span>
+            <p>Coverage may immediately terminate for fraud or deliberate concealment.</p>
+          </div>
+          <div class="risk-item medium">
+            <span>Evidence match | 0.872</span>
+            <p>Benefits are subject to underwriting approval and applicable waiting periods.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="workflow" class="band">
+        <p class="eyebrow">Workflow</p>
+        <h2>Built like a review desk, not a chatbot wrapper.</h2>
+        <div class="steps">
+          <article>
+            <span>01</span>
+            <h3>Ingest PDFs</h3>
+            <p>Extract text page by page, preserve document names, and build a searchable clause index.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Generate actions</h3>
+            <p>Convert risky wording, restricted coverages, and deadlines into a reviewer-ready action register.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Map coverage gaps</h3>
+            <p>Flag areas like flood, fraud, commercial use, waiting periods, and termination rights across policies.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Track obligations</h3>
+            <p>Extract operational requirements and due windows so policy duties do not disappear after signing.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="impact" class="impact">
+        <div>
+          <p class="eyebrow">Portfolio impact</p>
+          <h2>Designed around painful review moments.</h2>
+          <p>
+            Reviewers need to know what to renegotiate, what to monitor, and which policy is riskier.
+            PolicyLens focuses on those decisions instead of making users read another wall of extracted text.
+          </p>
+        </div>
+        <div class="impact-grid">
+          <div><strong>Action register</strong><span>Prioritized next steps</span></div>
+          <div><strong>Coverage radar</strong><span>Excluded or conditional exposures</span></div>
+          <div><strong>Obligation tracker</strong><span>Duties and due windows</span></div>
+          <div><strong>Policy compare</strong><span>Risk density across options</span></div>
+        </div>
+      </section>
+
+      <section id="deploy" class="band deploy">
+        <p class="eyebrow">Deployment model</p>
+        <h2>Vercel for the public portfolio, Streamlit for the analysis engine.</h2>
+        <p>
+          Vercel hosts this fast portfolio surface from the <code>public/</code> directory. The full
+          PDF analysis app uses Python ML dependencies and should run on Streamlit Community Cloud,
+          Render, Railway, or a container host.
+        </p>
+        <pre><code>vercel deploy
+streamlit run app.py</code></pre>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "auto_policy_sample.pdf": {
+    "COVERAGE_LIMIT": ["$100000", "$50000"],
+    "EXCLUSION": ["intentional damage", "racing events", "commercial delivery use", "fraud"],
+    "RISK_CLAUSE": ["sole discretion", "subject to underwriting approval", "material change in risk"],
+    "PREMIUM_TERM": ["Annual premium shall be payable"]
+  },
+  "health_policy_sample.pdf": {
+    "COVERAGE_LIMIT": ["$250000"],
+    "EXCLUSION": ["cosmetic treatment", "self inflicted injury", "war", "experimental treatment"],
+    "RISK_CLAUSE": ["subject to underwriting approval", "waiting periods", "without notice"],
+    "PREMIUM_TERM": ["Monthly premium shall be payable"]
+  },
+  "property_policy_sample.pdf": {
+    "COVERAGE_LIMIT": ["$500000"],
+    "EXCLUSION": ["wear and tear", "gradual deterioration", "inventory loss", "flood losses"],
+    "RISK_CLAUSE": ["sole discretion", "immediately terminate", "reasonable efforts"],
+    "PREMIUM_TERM": ["Quarterly premium shall be payable"]
+  }
+}

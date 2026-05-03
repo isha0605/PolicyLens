@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is the auto policy bodily injury coverage limit?",
+    "expected_terms": ["$100000"]
+  },
+  {
+    "question": "What health policy treatments are excluded?",
+    "expected_terms": ["cosmetic treatment"]
+  },
+  {
+    "question": "When can property coverage be terminated?",
+    "expected_terms": ["fraud", "concealment"]
+  }
+]

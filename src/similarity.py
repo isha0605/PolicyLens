@@ -19,7 +19,10 @@ class SearchResult:
 
 class SimilarityEngine:
     def __init__(self, model_name: str = "all-MiniLM-L6-v2") -> None:
-        self.model = SentenceTransformer(model_name)
+        try:
+            self.model = SentenceTransformer(model_name, local_files_only=True)
+        except Exception:
+            self.model = SentenceTransformer(model_name)
         self.index: faiss.IndexFlatIP | None = None
         self.metadata: List[Dict[str, str]] = []
 
